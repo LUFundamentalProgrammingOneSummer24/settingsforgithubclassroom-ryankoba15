@@ -1,1 +1,1 @@
-These are a list of all of my coding projects!
+The files below this one are where all of my coding projects are located!
